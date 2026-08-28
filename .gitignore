@@ -1,0 +1,14 @@
+# Keep secrets OUT of the public repo
+
+# Hardcoded DeepSeek API key
+claude-deepseek.ps1
+
+# Project docs that contain the API key (see the Security note in CLAUDE.md)
+CLAUDE.md
+
+# Claude Code local settings
+.claude/
+
+# OS junk
+Thumbs.db
+Desktop.ini
